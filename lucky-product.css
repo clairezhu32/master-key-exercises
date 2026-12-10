@@ -476,3 +476,36 @@ body.exercises-page {
   .exercises-page .sleep-track-card { min-height: 210px; }
   .exercises-page .library-panel { width: calc(100% - 40px); }
 }
+
+/* Homepage activation-focused layout */
+.home-page .hero.hero-editorial {
+  min-height: 660px;
+  grid-template-columns: minmax(0, 1fr) minmax(430px, .9fr);
+  gap: 76px;
+}
+.home-page .hero.hero-editorial h1 {
+  max-width: 690px;
+  font-size: clamp(52px, 5.8vw, 82px);
+  line-height: .95;
+}
+.home-page .hero.hero-editorial h1 span { display: inline; }
+.home-page .journey-map,
+.home-page .sample-week-card { border-radius: 4px; box-shadow: none; }
+.home-page .goal-paths { padding-top: 96px; border-top: 1px solid var(--line); }
+.home-page .goal-paths .section-heading { max-width: 760px; }
+.home-page .sample-copy h2,
+.home-page .product-flow-head h2 { font-family: Arial, Helvetica, sans-serif; font-weight: 700; }
+.home-page .method-details .steps { grid-template-columns: repeat(4, 1fr); }
+.home-page .method-details .step-card:nth-last-child(-n+3) { border-top: 1px solid var(--line); }
+
+@media (max-width: 900px) {
+  .home-page .hero.hero-editorial { grid-template-columns: 1fr; gap: 48px; }
+  .home-page .journey-map { width: min(100%, 650px); margin: 0 auto; }
+  .home-page .method-details .steps { grid-template-columns: 1fr; }
+  .home-page .method-details .step-card:nth-last-child(-n+3) { border-top: 0; }
+}
+
+@media (max-width: 700px) {
+  .home-page .hero.hero-editorial h1 { font-size: clamp(46px, 13vw, 64px); }
+  .home-page .hero-note { align-items: flex-start; }
+}

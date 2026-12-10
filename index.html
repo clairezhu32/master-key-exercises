@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Lucky turns one meaningful goal into a personalized 90-day plan with measurable actions and mindset practices that support follow-through.">
+  <meta name="description" content="Turn one meaningful goal into a personalized 90-day roadmap with three clear weekly actions, measurable progress, and mindset support.">
   <meta property="og:title" content="Lucky — Your 90-Day Action Plan and Mindset Practice">
-  <meta property="og:description" content="Choose one meaningful goal. Build a 90-day plan that pairs measurable weekly actions with the mindset shifts needed to sustain them.">
+  <meta property="og:description" content="See the whole 90-day journey, focus on three clear actions this week, and turn completed work into evidence of progress.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lucky-action-plan.vercel.app/">
   <meta property="og:image" content="https://lucky-action-plan.vercel.app/og-home.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://lucky-action-plan.vercel.app/og-home.jpg">
   <meta name="twitter:title" content="Lucky — Your 90-Day Action Plan and Mindset Practice">
-  <meta name="twitter:description" content="Choose one meaningful goal. Build a 90-day plan that pairs measurable weekly actions with the mindset shifts needed to sustain them.">
+  <meta name="twitter:description" content="See the whole 90-day journey, focus on three clear actions this week, and turn completed work into evidence of progress.">
   <link rel="canonical" href="https://lucky-action-plan.vercel.app/">
   <title>Lucky — Your 90-Day Action Plan and Mindset Practice</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -282,6 +282,70 @@
     .path-card p { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.55; }
     .path-card .arrow { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--mint); font-size: 12px; font-weight: 700; }
 
+    .journey-map {
+      overflow: hidden; border: 1px solid #4b4b42; border-radius: 4px;
+      background: radial-gradient(circle at 100% 0, rgba(215,255,88,.1), transparent 42%), var(--panel);
+    }
+    .journey-map-head { padding: 30px 32px 24px; border-bottom: 1px solid var(--line); }
+    .journey-map-head span, .sample-label, .flow-label {
+      color: var(--mint); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+    }
+    .journey-map-head h2 { max-width: 430px; margin-top: 8px; font-size: 22px; line-height: 1.3; }
+    .journey-map-head p { margin-top: 10px; color: var(--muted); font-size: 14px; }
+    .journey-phases { padding: 12px 32px 30px; }
+    .journey-phase {
+      position: relative; min-height: 76px; display: grid; grid-template-columns: 42px minmax(0,1fr); gap: 16px;
+      align-items: center; border-bottom: 1px solid var(--line);
+    }
+    .journey-phase:last-child { border-bottom: 0; }
+    .journey-phase::before {
+      content: ""; position: absolute; left: 20px; top: 50%; width: 1px; height: calc(100% + 1px); background: var(--line);
+    }
+    .journey-phase:last-child::before { display: none; }
+    .phase-marker {
+      position: relative; z-index: 1; width: 42px; height: 42px; display: grid; place-items: center;
+      border: 1px solid var(--line); color: var(--mint); background: #20201b; font-size: 12px; font-weight: 800;
+    }
+    .journey-phase strong { display: block; font-size: 15px; }
+    .journey-phase span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+
+    .sample-week { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; padding: 104px 0; }
+    .sample-week-grid { display: grid; grid-template-columns: minmax(0,.78fr) minmax(440px,1.22fr); gap: 72px; align-items: center; }
+    .sample-copy h2 { margin-top: 12px; font-size: clamp(36px,4.7vw,56px); line-height: 1.06; letter-spacing: -.045em; }
+    .sample-copy > p { margin-top: 20px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+    .sample-week-card { border: 1px solid #4b4b42; background: var(--panel); }
+    .sample-week-head { padding: 27px 30px 24px; border-bottom: 1px solid var(--line); }
+    .sample-week-head h3 { margin-top: 7px; font-size: 24px; }
+    .sample-outcome { margin-top: 8px; color: var(--muted); font-size: 14px; }
+    .sample-actions { padding: 8px 30px; }
+    .sample-action { min-height: 62px; display: grid; grid-template-columns: 25px 1fr; gap: 14px; align-items: center; border-bottom: 1px solid var(--line); }
+    .sample-check { width: 21px; height: 21px; border: 1px solid #626258; background: #20201b; }
+    .sample-action span { color: #deddd3; font-size: 14px; }
+    .sample-mindset { margin: 0 30px 28px; padding: 18px; border-left: 3px solid var(--mint); background: #20201b; }
+    .sample-mindset strong { display: block; margin-top: 5px; font-size: 15px; }
+    .sample-mindset p { margin-top: 4px; color: var(--muted); font-size: 12px; }
+
+    .product-flow { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; padding: 104px 0; border-top: 1px solid var(--line); }
+    .product-flow-head { max-width: 670px; }
+    .product-flow-head h2 { margin-top: 12px; font-size: clamp(36px,4.7vw,56px); line-height: 1.06; letter-spacing: -.045em; }
+    .product-flow-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid var(--line); }
+    .flow-step { padding: 28px 34px 12px 0; border-right: 1px solid var(--line); }
+    .flow-step + .flow-step { padding-left: 34px; }
+    .flow-step:last-child { border-right: 0; }
+    .flow-step-index { color: var(--mint); font-size: 13px; font-weight: 800; }
+    .flow-step h3 { margin-top: 34px; font-size: 20px; }
+    .flow-step p { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.65; }
+
+    .method-details { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .method-details summary {
+      min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      color: var(--text); font-size: 16px; font-weight: 700; cursor: pointer; list-style: none;
+    }
+    .method-details summary::-webkit-details-marker { display: none; }
+    .method-details summary::after { content: "+"; color: var(--mint); font-size: 25px; font-weight: 400; }
+    .method-details[open] summary::after { content: "−"; }
+    .method-details .steps { margin-bottom: 34px; }
+
     .footer { width: min(var(--max), calc(100% - 40px)); min-height: 90px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); color: #747d98; font-size: 11px; }
     .footer-links { display: flex; gap: 22px; }
 
@@ -297,6 +361,11 @@
       .proof-item { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--line); }
       .proof-item:last-child { border-bottom: 0; }
       .feature-grid { grid-template-columns: 1fr; }
+      .sample-week-grid { grid-template-columns: 1fr; gap: 44px; }
+      .sample-week-card { width: min(100%, 650px); }
+      .product-flow-grid { grid-template-columns: 1fr; }
+      .flow-step, .flow-step + .flow-step { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .flow-step:last-child { border-bottom: 0; }
     }
 
     @media (max-width: 600px) {
@@ -312,6 +381,10 @@
       .step-card { min-height: 250px; }
       .feature { padding: 18px; }
       .waitlist-section, .goal-paths { width: calc(100% - 32px); padding: 70px 0; }
+      .sample-week, .product-flow { width: calc(100% - 32px); padding: 76px 0; }
+      .journey-map-head, .journey-phases { padding-left: 20px; padding-right: 20px; }
+      .sample-week-head, .sample-actions { padding-left: 20px; padding-right: 20px; }
+      .sample-mindset { margin-left: 20px; margin-right: 20px; }
       .waitlist-form { flex-direction: column; }
       .waitlist-form input, .waitlist-form button { width: 100%; }
       .final-cta { width: calc(100% - 32px); margin-bottom: 80px; padding: 54px 22px; }
@@ -372,164 +445,136 @@
   <main>
     <section class="hero hero-editorial">
       <div class="hero-copy">
-        <div class="eyebrow">One meaningful goal. Real action. A stronger identity.</div>
-        <h1>Your <span>90-Day</span><br>Action + Mindset Plan</h1>
-        <p>Make measurable progress every week while changing the beliefs and patterns that make consistent action difficult.</p>
+        <div class="eyebrow">One meaningful goal. Three clear actions each week.</div>
+        <h1>Turn one important goal into <span>this week’s next three actions.</span></h1>
+        <p>Lucky builds a personalized 90-day roadmap, keeps the current week simple, and helps you turn completed actions into evidence that you are moving forward.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="/goals">Build my 90-day plan <span>→</span></a>
-          <button class="button button-secondary" id="hero-auth-btn" type="button">Sign in to Lucky</button>
+          <a class="button button-primary" href="/goals">Build my plan</a>
+          <a class="button button-secondary" href="#sample-week">See a sample week</a>
         </div>
-        <div class="hero-signature"><span aria-hidden="true">✦</span> Focus. Progress. Momentum.</div>
+        <div class="hero-note"><span>First plan is free</span><span>No account required to generate</span></div>
       </div>
 
-      <div class="plan-showcase" aria-label="Example 90-day action and mindset plan">
-        <div class="plan-showcase-head">
-          <div class="plan-target" aria-hidden="true">↗</div>
-          <div>
-            <span>Example outcome + identity</span>
-            <h2>Move toward an AI PM role while becoming a visible product leader who owns outcomes.</h2>
-          </div>
+      <div class="journey-map" aria-label="How a Lucky plan moves from goal to outcome">
+        <div class="journey-map-head">
+          <span>Your full roadmap</span>
+          <h2>See the whole journey. Work only on the week in front of you.</h2>
+          <p>Every phase ends with something concrete you can point to.</p>
         </div>
-        <div class="plan-week-list">
-          <div class="plan-week"><strong>Week 1</strong><i>✓</i><span>Target Acquisition</span></div>
-          <div class="plan-week"><strong>Week 2</strong><i>✓</i><span>Threat Modeling</span></div>
-          <div class="plan-week"><strong>Week 3</strong><i>✓</i><span>Identity Engineering</span></div>
-          <div class="plan-week"><strong>Week 4</strong><i>✓</i><span>Environmental Sabotage</span></div>
-          <div class="plan-week"><strong>Week 5</strong><i>✓</i><span>Mammalian Brain Reprogramming (FATE)</span></div>
-          <div class="plan-week"><strong>Week 6</strong><i>✓</i><span>FEAR Protocol</span></div>
-          <div class="plan-week"><strong>Week 7</strong><i>✓</i><span>Identity Integration</span></div>
-          <div class="plan-week"><strong>Week 8</strong><i>✓</i><span>Refine the target identity</span></div>
-          <div class="plan-week"><strong>Week 9</strong><i>✓</i><span>Update the two futures</span></div>
-          <div class="plan-week"><strong>Week 10</strong><i>✓</i><span>Deepen the identity code</span></div>
-          <div class="plan-week"><strong>Week 11</strong><i>✓</i><span>Strengthen cues and FATE</span></div>
-          <div class="plan-week"><strong>Week 12</strong><i>✓</i><span>Integrate FEAR into a continuation ritual</span></div>
+        <div class="journey-phases">
+          <div class="journey-phase"><div class="phase-marker">01</div><div><strong>Choose the target</strong><span>Define a measurable outcome and starting point.</span></div></div>
+          <div class="journey-phase"><div class="phase-marker">02</div><div><strong>Build momentum</strong><span>Complete small, countable actions every week.</span></div></div>
+          <div class="journey-phase"><div class="phase-marker">03</div><div><strong>Create evidence</strong><span>Log what happened and learn from the result.</span></div></div>
+          <div class="journey-phase"><div class="phase-marker">04</div><div><strong>Reach the outcome</strong><span>Review the 90 days and keep what works.</span></div></div>
         </div>
-        <p class="plan-showcase-note">Every week pairs three concrete actions with one mindset practice, then asks what evidence you created.</p>
-      </div>
-    </section>
-
-    <section class="proof" aria-label="Product details">
-      <div class="proof-inner">
-        <div class="proof-item"><strong>90</strong><span>days of personalized<br>direction and execution</span></div>
-        <div class="proof-item"><strong>12</strong><span>weekly milestones<br>with checkable actions</span></div>
-        <div class="proof-item"><strong>7</strong><span>mindset shifts<br>supporting real action</span></div>
-      </div>
-    </section>
-
-    <section class="waitlist-section" aria-labelledby="waitlist-title">
-      <h2 id="waitlist-title">Get early access to new practices in Lucky Exercises</h2>
-      <p>Join the waitlist for new practices, habit templates, and the accountability features coming next. No spam.</p>
-      <form class="waitlist-form" id="waitlist-form" novalidate>
-        <input type="email" id="waitlist-email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
-        <button type="submit" id="waitlist-submit">Join waitlist</button>
-      </form>
-      <p class="waitlist-status" id="waitlist-status" aria-live="polite"></p>
-    </section>
-
-    <section class="video-feature" aria-labelledby="video-feature-title">
-      <div class="video-feature-head">
-        <div class="section-kicker">Where the name comes from</div>
-        <h2 id="video-feature-title">Stanford's luck researcher on manifesting the life you want</h2>
-        <p>Dr. Tina Seelig on The Mel Robbins Podcast, on why luck isn't something that happens to you—it's something you build through action. That idea is why Lucky exists.</p>
-      </div>
-      <div class="video-embed" style="max-width:720px;margin:0 auto">
-        <iframe src="https://www.facebook.com/plugins/video.php?height=314&amp;href=https%3A%2F%2Fwww.facebook.com%2Fmelrobbins%2Fvideos%2Fstanford-luck-researcher-how-to-manifest-the-life-you-want%2F1276277637984247%2F&amp;show_text=false&amp;width=560&amp;t=0" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="Stanford Luck Researcher: How to Manifest the Life You Want — The Mel Robbins Podcast"></iframe>
-      </div>
-    </section>
-
-    <section class="section" id="how">
-      <div class="section-heading">
-        <div class="section-kicker">The Lucky method</div>
-        <h2>Seven mindset steps that support real-world action.</h2>
-        <p>Lucky does not ask you to choose between doing the work and changing how you see yourself. Each week combines measurable action with a focused mindset practice, so action creates evidence and evidence strengthens identity.</p>
-      </div>
-      <div class="steps">
-        <article class="step-card">
-          <div class="step-number">1</div>
-          <h3>Target Acquisition</h3>
-          <p>Define a precise arrival condition: who you are becoming and how that identity operates in an ordinary difficult moment.</p>
-          <span class="step-output">Week 1 · A precise identity target</span>
-        </article>
-        <article class="step-card">
-          <div class="step-number">2</div>
-          <h3>Threat Modeling</h3>
-          <p>Contrast two vivid 10-year futures, then extend the unchanged-identity trajectory to Year 20—without fear, shame or catastrophizing.</p>
-          <span class="step-output">Week 2 · Year 10 contrast + Year 20 cost</span>
-        </article>
-        <article class="step-card">
-          <div class="step-number">3</div>
-          <h3>Identity Engineering</h3>
-          <p>Choose three beliefs, three default ways of being and three inner standards that define the person you are becoming.</p>
-          <span class="step-output">Week 3 · Beliefs, defaults and standards</span>
-        </article>
-        <article class="step-card">
-          <div class="step-number">4</div>
-          <h3>Environmental Sabotage</h3>
-          <p>Make small, safe changes to language, space and routines so your environment stops automatically calling up the old identity.</p>
-          <span class="step-output">Week 4 · Interrupt old cues safely</span>
-        </article>
-        <article class="step-card">
-          <div class="step-number">5</div>
-          <h3>Mammalian Brain Reprogramming (FATE)</h3>
-          <p>Use focus, credible authority, supportive tribe and emotion to make your relationship with the future self more vivid and personal.</p>
-          <span class="step-output">Week 5 · Focus, authority, tribe, emotion</span>
-        </article>
-        <article class="step-card">
-          <div class="step-number">6</div>
-          <h3>FEAR Protocol</h3>
-          <p>Combine focused attention, emotion, safe novelty and repetition. The aim is familiarity—not forcing yourself to believe something unbelievable.</p>
-          <span class="step-output">Week 6 · Focus, emotion, novelty, repetition</span>
-        </article>
-        <article class="step-card">
-          <div class="step-number">7</div>
-          <h3>Identity Integration</h3>
-          <p>Notice and consolidate the point where the new pattern starts feeling less like something you force and more like who you are.</p>
-          <span class="step-output">Week 7 · Integration and identity evidence</span>
-        </article>
       </div>
     </section>
 
     <section class="goal-paths" aria-labelledby="goal-paths-title">
       <div class="section-heading">
         <div class="section-kicker">Start with your goal area</div>
-        <h2 id="goal-paths-title">90-day action + mindset plans for the goals people come back to</h2>
-        <p>Pick the area that matters most. Lucky will show you what to do each week and help you become the person who can sustain it.</p>
+        <h2 id="goal-paths-title">What do you want to move forward?</h2>
+        <p>Choose the area that matters now. Lucky will turn it into a roadmap with concrete weekly actions and one focused mindset practice.</p>
       </div>
       <div class="paths-grid">
-        <a class="path-card" href="/career-plan">
-          <h3>Career change</h3>
-          <p>Switch roles or industries without quitting first.</p>
-          <span class="arrow">Read the plan <span>→</span></span>
-        </a>
-        <a class="path-card" href="/health-plan">
-          <h3>Health & fitness</h3>
-          <p>Build a routine that survives a busy schedule.</p>
-          <span class="arrow">Read the plan <span>→</span></span>
-        </a>
-        <a class="path-card" href="/finance-plan">
-          <h3>Financial goal</h3>
-          <p>Save, pay off debt, or start investing systematically.</p>
-          <span class="arrow">Read the plan <span>→</span></span>
-        </a>
-        <a class="path-card" href="/relationships-plan">
-          <h3>Relationships</h3>
-          <p>Make time and improve communication with the people who matter.</p>
-          <span class="arrow">Read the plan <span>→</span></span>
-        </a>
-        <a class="path-card" href="/launch-plan">
-          <h3>Launch something</h3>
-          <p>Ship a side project, newsletter, or small business.</p>
-          <span class="arrow">Read the plan <span>→</span></span>
-        </a>
+        <a class="path-card" href="/dream-job"><h3>Dream Job</h3><p>Move from applications to interviews, offers, and a strong start.</p><span class="arrow">Build this roadmap</span></a>
+        <a class="path-card" href="/career-plan"><h3>Career change</h3><p>Switch roles or industries without quitting first.</p><span class="arrow">Explore this plan</span></a>
+        <a class="path-card" href="/health-plan"><h3>Health & fitness</h3><p>Build a routine that survives a busy schedule.</p><span class="arrow">Explore this plan</span></a>
+        <a class="path-card" href="/finance-plan"><h3>Financial goal</h3><p>Save, pay off debt, or start investing systematically.</p><span class="arrow">Explore this plan</span></a>
+        <a class="path-card" href="/relationships-plan"><h3>Relationships</h3><p>Make time and improve communication with the people who matter.</p><span class="arrow">Explore this plan</span></a>
+        <a class="path-card" href="/launch-plan"><h3>Launch something</h3><p>Ship a side project, newsletter, or small business.</p><span class="arrow">Explore this plan</span></a>
+      </div>
+    </section>
+
+    <section class="sample-week" id="sample-week" aria-labelledby="sample-week-title">
+      <div class="sample-week-grid">
+        <div class="sample-copy">
+          <div class="sample-label">The road, not another life audit</div>
+          <h2 id="sample-week-title">Open Lucky and know exactly what to do next.</h2>
+          <p>The full 90 days stay visible, but only the current week asks for your attention. Each action is countable, and every completed action can hold a short evidence note.</p>
+        </div>
+        <article class="sample-week-card" aria-label="Example current week">
+          <div class="sample-week-head">
+            <div class="sample-label">Current week · Career example</div>
+            <h3>Define your target</h3>
+            <p class="sample-outcome">Outcome: a clear target role, compensation floor, and first ten companies.</p>
+          </div>
+          <div class="sample-actions">
+            <div class="sample-action"><span class="sample-check" aria-hidden="true"></span><span>Write one positioning statement for your target role.</span></div>
+            <div class="sample-action"><span class="sample-check" aria-hidden="true"></span><span>Set and record your walk-away compensation number.</span></div>
+            <div class="sample-action"><span class="sample-check" aria-hidden="true"></span><span>Add 10 target companies to your pipeline.</span></div>
+          </div>
+          <div class="sample-mindset"><span class="sample-label">Mindset support</span><strong>Define the offer you will sign</strong><p>Describe the signed offer in one vivid, credible paragraph.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-flow" id="how" aria-labelledby="how-title">
+      <div class="product-flow-head">
+        <div class="flow-label">How Lucky works</div>
+        <h2 id="how-title">Plan. Act. Create evidence.</h2>
+      </div>
+      <div class="product-flow-grid">
+        <article class="flow-step"><span class="flow-step-index">01</span><h3>Tell Lucky where you are</h3><p>Answer a few focused questions about the outcome, your starting point, available time, and likely obstacle.</p></article>
+        <article class="flow-step"><span class="flow-step-index">02</span><h3>Do three actions this week</h3><p>Work from one uncluttered weekly view with concrete tasks, a clear outcome, and one supportive practice.</p></article>
+        <article class="flow-step"><span class="flow-step-index">03</span><h3>Log evidence and adjust</h3><p>Record what you completed, update real-world results, and use the review to decide what the next week needs.</p></article>
+      </div>
+    </section>
+
+    <section class="proof" aria-label="Product details">
+      <div class="proof-inner">
+        <div class="proof-item"><strong>90</strong><span>days mapped from<br>starting point to outcome</span></div>
+        <div class="proof-item"><strong>3</strong><span>countable actions<br>in the current week</span></div>
+        <div class="proof-item"><strong>1</strong><span>mindset practice<br>supporting follow-through</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="method">
+      <div class="section-heading">
+        <div class="section-kicker">The system underneath the plan</div>
+        <h2>Action creates evidence. Evidence strengthens identity.</h2>
+        <p>Lucky combines measurable action with short mindset practices for the moments when avoidance, uncertainty, or an old pattern gets in the way.</p>
+      </div>
+      <details class="method-details">
+        <summary>Explore the seven steps of the Lucky Method</summary>
+        <div class="steps">
+          <article class="step-card"><div class="step-number">1</div><h3>Target Acquisition</h3><p>Define a precise arrival condition: who you are becoming and how that identity operates in a difficult moment.</p><span class="step-output">A precise identity target</span></article>
+          <article class="step-card"><div class="step-number">2</div><h3>Threat Modeling</h3><p>Contrast the future created by consistent action with the future created by waiting.</p><span class="step-output">A clear reason to move</span></article>
+          <article class="step-card"><div class="step-number">3</div><h3>Identity Engineering</h3><p>Choose the beliefs, default behaviors, and standards that support your goal.</p><span class="step-output">A practical identity code</span></article>
+          <article class="step-card"><div class="step-number">4</div><h3>Environmental Sabotage</h3><p>Change cues, language, and routines so your environment supports the next action.</p><span class="step-output">Fewer automatic obstacles</span></article>
+          <article class="step-card"><div class="step-number">5</div><h3>Mammalian Brain Reprogramming (FATE)</h3><p>Use focus, credible authority, supportive tribe, and emotion to make progress feel more familiar.</p><span class="step-output">A vivid, credible future</span></article>
+          <article class="step-card"><div class="step-number">6</div><h3>FEAR Protocol</h3><p>Combine focused attention, emotion, safe novelty, and repetition. The aim is familiarity, not forced confidence.</p><span class="step-output">Practice before pressure</span></article>
+          <article class="step-card"><div class="step-number">7</div><h3>Identity Integration</h3><p>Notice and consolidate the point where the new pattern starts feeling natural.</p><span class="step-output">Evidence of who you are becoming</span></article>
+        </div>
+      </details>
+    </section>
+
+    <section class="video-feature" aria-labelledby="video-feature-title">
+      <div class="video-feature-head">
+        <div class="section-kicker">Where the name comes from</div>
+        <h2 id="video-feature-title">Luck is something you build through action.</h2>
+        <p>Dr. Tina Seelig on The Mel Robbins Podcast explains why luck is not only something that happens to you. That idea is why Lucky exists.</p>
+      </div>
+      <div class="video-embed" style="max-width:720px;margin:0 auto">
+        <iframe src="https://www.facebook.com/plugins/video.php?height=314&amp;href=https%3A%2F%2Fwww.facebook.com%2Fmelrobbins%2Fvideos%2Fstanford-luck-researcher-how-to-manifest-the-life-you-want%2F1276277637984247%2F&amp;show_text=false&amp;width=560&amp;t=0" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="Stanford Luck Researcher: How to Manifest the Life You Want — The Mel Robbins Podcast"></iframe>
       </div>
     </section>
 
     <section class="final-cta">
-      <h2>Turn mindset into movement.</h2>
-      <p>Build a 90-day plan with concrete weekly actions, supportive mindset practices and measurable progress.</p>
-      <a class="button button-primary" href="/goals">Build my 90-day plan <span>→</span></a>
+      <h2>Know what to do this week.</h2>
+      <p>Build a personalized 90-day roadmap with concrete actions, supportive mindset practices, and measurable progress.</p>
+      <a class="button button-primary" href="/goals">Build my plan</a>
     </section>
 
+    <section class="waitlist-section" aria-labelledby="waitlist-title">
+      <h2 id="waitlist-title">Get new Lucky practices and product updates</h2>
+      <p>Occasional updates about new guided practices, plan templates, and accountability features. No spam.</p>
+      <form class="waitlist-form" id="waitlist-form" novalidate>
+        <input type="email" id="waitlist-email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
+        <button type="submit" id="waitlist-submit">Get updates</button>
+      </form>
+      <p class="waitlist-status" id="waitlist-status" aria-live="polite"></p>
+    </section>
   </main>
 
   <footer class="footer">
@@ -636,7 +681,8 @@
       sessionStorage.setItem(PENDING_PLAN_RETURN_KEY, '1');
       openAuthModal();
     });
-    document.getElementById('hero-auth-btn').addEventListener('click', () => {
+    const heroAuthBtn = document.getElementById('hero-auth-btn');
+    if (heroAuthBtn) heroAuthBtn.addEventListener('click', () => {
       if (currentUser) window.location.href = '/goals';
       else openAuthModal();
     });
@@ -672,7 +718,7 @@
         let data = {};
         try { data = await response.json(); } catch (_) {}
         if (response.status === 202) {
-          waitlistStatus.textContent = 'You’re on the list. I’ll email you when new features go live.';
+          waitlistStatus.textContent = 'You’re subscribed. I’ll email you when something useful is ready.';
           waitlistStatus.className = 'waitlist-status success';
           waitlistEmail.value = '';
         } else if (response.status === 409) {
