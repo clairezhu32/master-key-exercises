@@ -82,7 +82,7 @@
 
 .prose p {
   margin-top: 16px;
-  color: #d7dbea;
+  color: #44423f;
   font-size: 16px;
   line-height: 1.75;
 }
@@ -90,7 +90,7 @@
 .prose ul,
 .prose ol {
   margin: 16px 0 0 20px;
-  color: #d7dbea;
+  color: #44423f;
   font-size: 16px;
 }
 
@@ -177,7 +177,7 @@
   padding: 13px 0 13px 28px;
   position: relative;
   border-bottom: 1px solid var(--line);
-  color: #dce0ef;
+  color: #44423f;
   font-size: 15px;
   line-height: 1.6;
 }

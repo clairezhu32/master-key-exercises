@@ -24,17 +24,17 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg:        #080b17;
-      --surface:   #0f152b;
-      --card:      #131a33;
-      --border:    rgba(255,255,255,0.11);
+      --bg:        #fff7e7;
+      --surface:   #fff1dd;
+      --card:      #fffdf8;
+      --border:    rgba(93,72,50,0.11);
       --gold:      #7e9f4b;
-      --gold-dim:  #725cff;
-      --gold-glow: rgba(157,140,255,0.12);
-      --text:      #f7f5ff;
+      --gold-dim:  #e55a2b;
+      --gold-glow: rgba(255,107,53,0.12);
+      --text:      #2d2c2b;
       --text-dim:  #9a8a7a;
       --text-faint:#747d99;
-      --green:     #71e5c1;
+      --green:     #ff6b35;
       --radius:    14px;
     }
 
@@ -42,7 +42,7 @@
 
     body {
       font-family: 'DM Sans', sans-serif;
-      background: radial-gradient(circle at 85% 4%,rgba(114,92,255,.2),transparent 30rem),radial-gradient(circle at 5% 60%,rgba(113,229,193,.08),transparent 28rem),var(--bg);
+      background: radial-gradient(circle at 85% 4%,rgba(255,107,53,.2),transparent 30rem),radial-gradient(circle at 5% 60%,rgba(255,210,92,.08),transparent 28rem),var(--bg);
       color: var(--text);
       min-height: 100vh;
       line-height: 1.6;
@@ -271,7 +271,7 @@
       padding: 9px 15px;
       border: 1px solid var(--border);
       border-radius: 999px;
-      background: rgba(255,255,255,.04);
+      background: rgba(93,72,50,.04);
       color: var(--text-dim);
       font-size: 12px;
       font-family: inherit;
@@ -279,9 +279,9 @@
       transition: .2s ease;
     }
     .share-btn:hover {
-      border-color: rgba(157,140,255,.45);
+      border-color: rgba(255,107,53,.45);
       color: var(--text);
-      background: rgba(157,140,255,.08);
+      background: rgba(255,107,53,.08);
     }
     .share-btn svg {
       width: 14px;
@@ -1195,25 +1195,25 @@
       font-family: 'Playfair Display', serif;
     }
     .header-title { color: var(--text); font-weight: 600; letter-spacing: -.02em; }
-    .header { box-shadow: 0 1px 0 rgba(255,255,255,.02); }
+    .header { box-shadow: 0 1px 0 rgba(93,72,50,.02); }
     .exercise-card { border-radius: 16px; box-shadow: 0 16px 38px rgba(0,0,0,.16); }
-    .exercise-card:hover { border-color: rgba(157,140,255,.55); background: rgba(25,33,61,.96); }
-    .exercise-card.completed { border-color: rgba(113,229,193,.38); }
+    .exercise-card:hover { border-color: rgba(255,107,53,.55); background: rgba(253,235,215,.96); }
+    .exercise-card.completed { border-color: rgba(255,210,92,.38); }
     .exercise-card.completed::after, .progress-bar-fill { background: linear-gradient(90deg,var(--green),var(--gold)); }
     .goal-banner, .journey-card, .intention-wrap, .exercise-instructions,
-    .ex-affirmation, .intro-quote, .journal-entry { border-color: rgba(157,140,255,.25); }
+    .ex-affirmation, .intro-quote, .journal-entry { border-color: rgba(255,107,53,.25); }
     .exercise-card, .goal-banner, .journey-card, .intention-wrap,
     .exercise-instructions, .journal-entry { background-color: var(--card); }
-    .ex-affirmation.personalized { border-color: rgba(157,140,255,.45); }
-    .start-btn, .intro-cta { background: linear-gradient(110deg,var(--green),var(--gold)); color:#07140f; border-color:transparent; font-weight:700; }
-    .complete-btn { background: var(--green); border-color: var(--green); color:#07140f; }
-    .exercise-card, button, input, textarea, select { -webkit-tap-highlight-color: rgba(157,140,255,.15); }
+    .ex-affirmation.personalized { border-color: rgba(255,107,53,.45); }
+    .start-btn, .intro-cta { background: linear-gradient(110deg,var(--green),var(--gold)); color:#fff7e7; border-color:transparent; font-weight:700; }
+    .complete-btn { background: var(--green); border-color: var(--green); color:#fff7e7; }
+    .exercise-card, button, input, textarea, select { -webkit-tap-highlight-color: rgba(255,107,53,.15); }
 
     .arrival-card, .guidance-card, .sound-card {
       padding: 18px;
       border: 1px solid var(--border);
       border-radius: 14px;
-      background: rgba(25,33,61,.66);
+      background: rgba(253,235,215,.66);
     }
     .arrival-card p, .guidance-block p { color: var(--text-dim); font-size: .9rem; line-height: 1.7; }
     .arrival-card strong, .guidance-block strong { color: var(--text); }
@@ -1226,7 +1226,7 @@
     .sound-btn { min-height: 38px; padding: 0 13px; border: 1px solid var(--border); border-radius: 9px; color: var(--text-dim); background: transparent; cursor: pointer; }
     .sound-btn:hover, .sound-btn.active { border-color: var(--gold); color: var(--text); background: var(--gold-glow); }
     .sound-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-    .sound-stop { padding: 7px 11px; border: 0; border-radius: 8px; color: #07140f; background: var(--green); font-weight: 700; cursor: pointer; }
+    .sound-stop { padding: 7px 11px; border: 0; border-radius: 8px; color: #fff7e7; background: var(--green); font-weight: 700; cursor: pointer; }
     .sound-volume { width: min(190px,50vw); accent-color: var(--gold); }
     .sound-duration { min-height: 36px; padding: 0 9px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); background: var(--surface); }
     .sound-status { color: var(--text-faint); font-size: .75rem; }
@@ -1298,7 +1298,7 @@
   <div class="list-hero">
     <div class="library-kicker">Lucky Exercises</div>
     <h1>Support the person <em>doing the plan.</em></h1>
-    <p>Choose a guided practice for focused action, a short visualization for a more supportive mindset, or a calming sleep track for the end of the day. These practices support reflection and consistency;</p>     <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;">       <a href="/affirmations" style="padding:12px 24px;border:1px solid rgba(157,140,255,.45);border-radius:12px;background:rgba(157,140,255,.08);font-weight:600;font-size:14px;">📝 Affirmation cards</a>       <a href="/visualization" style="padding:12px 24px;border:1px solid rgba(113,229,193,.45);border-radius:12px;background:rgba(113,229,193,.08);font-weight:600;font-size:14px;">🌅 Daily visualization</a>     </div> they do not guarantee outcomes or replace professional care.</p>
+    <p>Choose a guided practice for focused action, a short visualization for a more supportive mindset, or a calming sleep track for the end of the day. These practices support reflection and consistency;</p>     <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;">       <a href="/affirmations" style="padding:12px 24px;border:1px solid rgba(255,107,53,.45);border-radius:12px;background:rgba(255,107,53,.08);font-weight:600;font-size:14px;">📝 Affirmation cards</a>       <a href="/visualization" style="padding:12px 24px;border:1px solid rgba(255,210,92,.45);border-radius:12px;background:rgba(255,210,92,.08);font-weight:600;font-size:14px;">🌅 Daily visualization</a>     </div> they do not guarantee outcomes or replace professional care.</p>
   </div>
 
   <section class="library-panel active" id="module-exercises">
