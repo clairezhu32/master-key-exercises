@@ -1,4 +1,4 @@
-const CACHE = 'lucky-pwa-v7';
+const CACHE = 'lucky-pwa-v8';
 const CORE = ['/', '/goals', '/exercises', '/job-prompts', '/offline', '/manifest.webmanifest', '/icons/lucky-192.png', '/icons/lucky-512.png'];
 
 self.addEventListener('install', event => {
