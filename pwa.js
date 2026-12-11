@@ -43,10 +43,10 @@
     applyStyles(button, {
       minHeight: '46px',
       padding: '0 16px',
-      border: secondary ? '1px solid #56564d' : '1px solid #d7ff58',
+      border: secondary ? '1px solid #56564d' : '1px solid #ff6b35',
       borderRadius: '8px',
-      color: secondary ? '#f4f3ec' : '#11110f',
-      background: secondary ? '#171714' : '#d7ff58',
+      color: secondary ? '#f4f3ec' : '#fff7e7',
+      background: secondary ? '#171714' : '#ff6b35',
       font: '700 13px system-ui, sans-serif',
       cursor: 'pointer'
     });
@@ -126,13 +126,13 @@
     const sheet = document.createElement('div');
     applyStyles(sheet, {
       position: 'relative', width: 'min(520px, 100%)', padding: '24px', border: '1px solid #56564d',
-      borderRadius: '16px 16px 10px 10px', color: '#f4f3ec', background: '#20201b',
+      borderRadius: '16px 16px 10px 10px', color: '#f4f3ec', background: '#fdebd7',
       boxShadow: '0 22px 70px rgba(0,0,0,.55)', font: '14px/1.55 system-ui, sans-serif'
     });
 
     const eyebrow = document.createElement('div');
     eyebrow.textContent = 'LUCKY ON YOUR PHONE';
-    applyStyles(eyebrow, { marginBottom: '8px', color: '#d7ff58', fontSize: '11px', fontWeight: '800', letterSpacing: '.09em' });
+    applyStyles(eyebrow, { marginBottom: '8px', color: '#ff6b35', fontSize: '11px', fontWeight: '800', letterSpacing: '.09em' });
 
     const title = document.createElement('h2');
     title.id = 'lucky-install-title';
@@ -150,7 +150,7 @@
 
     const note = document.createElement('p');
     note.textContent = info.note;
-    applyStyles(note, { margin: '0 0 18px', color: '#aaa99e', fontSize: '12px' });
+    applyStyles(note, { margin: '0 0 18px', color: '#6b5d4f', fontSize: '12px' });
 
     const actions = document.createElement('div');
     applyStyles(actions, { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' });
@@ -186,7 +186,7 @@
     button.setAttribute('aria-label', button.textContent);
     applyStyles(button, {
       position: 'fixed', right: '14px', bottom: '14px', zIndex: '9999', minHeight: '46px', padding: '0 17px',
-      border: '1px solid #d7ff58', borderRadius: '8px', color: '#11110f', background: '#d7ff58',
+      border: '1px solid #ff6b35', borderRadius: '8px', color: '#fff7e7', background: '#ff6b35',
       font: '700 13px system-ui, sans-serif', boxShadow: '0 10px 30px rgba(0,0,0,.4)', cursor: 'pointer'
     });
     button.addEventListener('click', async () => {

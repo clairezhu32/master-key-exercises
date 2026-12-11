@@ -29,8 +29,8 @@
       --panel-2: #19213d;
       --line: rgba(255,255,255,.1);
       --text: #f7f5ff;
-      --muted: #a8adc2;
-      --violet: #9d8cff;
+      --muted: #9a8a7a;
+      --violet: #7e9f4b;
       --violet-2: #725cff;
       --mint: #71e5c1;
       --warm: #ffd9a2;
@@ -126,7 +126,7 @@
     .google-btn:hover { background: #f0f0f0; }
     .google-btn:active { transform: scale(.98); }
     .google-btn:disabled { opacity: .6; cursor: default; }
-    .auth-modal-note { margin-top: 18px !important; color: #747d98 !important; font-size: 11px !important; }
+    .auth-modal-note { margin-top: 18px !important; color: #9a8a7a !important; font-size: 11px !important; }
 
     .hero {
       width: min(var(--max), calc(100% - 40px));
@@ -140,7 +140,7 @@
     }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 9px; margin-bottom: 24px; padding: 7px 12px;
-      color: #c5bbff; border: 1px solid rgba(157,140,255,.22); border-radius: 999px;
+      color: #ffd25c; border: 1px solid rgba(157,140,255,.22); border-radius: 999px;
       background: rgba(157,140,255,.08); font-size: 11px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase;
     }
     .eyebrow-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 12px var(--mint); }
@@ -154,7 +154,7 @@
     }
     .hero h1 em {
       color: transparent;
-      background: linear-gradient(100deg, var(--mint), #b6aaff 55%, var(--warm));
+      background: linear-gradient(100deg, var(--mint), #a8c686 55%, var(--warm));
       -webkit-background-clip: text; background-clip: text;
       font-style: italic;
     }
@@ -167,7 +167,7 @@
       gap: 24px; border-radius: 10px; font: 700 14px "DM Sans", sans-serif; cursor: pointer; transition: .2s ease;
     }
     .button-primary {
-      color: #0a0d18; background: linear-gradient(100deg, var(--mint), #a99bff);
+      color: #0a0d18; background: linear-gradient(100deg, var(--mint), #a8c686);
       box-shadow: 0 12px 32px rgba(113,229,193,.13);
     }
     .button-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(113,229,193,.2); }
@@ -262,7 +262,7 @@
     .waitlist-form input:focus { border-color: rgba(157,140,255,.55); background: rgba(255,255,255,.055); }
     .waitlist-form button {
       min-height: 52px; padding: 0 22px; color: var(--night); border: 0; border-radius: 10px;
-      background: linear-gradient(100deg, var(--mint), #a99bff); font: 700 14px "DM Sans", sans-serif; cursor: pointer; transition: .2s ease;
+      background: linear-gradient(100deg, var(--mint), #a8c686); font: 700 14px "DM Sans", sans-serif; cursor: pointer; transition: .2s ease;
     }
     .waitlist-form button:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(113,229,193,.18); }
     .waitlist-form button:disabled { opacity: .6; cursor: default; transform: none; }
@@ -283,8 +283,8 @@
     .path-card .arrow { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--mint); font-size: 12px; font-weight: 700; }
 
     .journey-map {
-      overflow: hidden; border: 1px solid #4b4b42; border-radius: 4px;
-      background: radial-gradient(circle at 100% 0, rgba(215,255,88,.1), transparent 42%), var(--panel);
+      overflow: hidden; border: 1px solid #d8c3a5; border-radius: 4px;
+      background: radial-gradient(circle at 100% 0, rgba(255,107,53,.1), transparent 42%), var(--panel);
     }
     .journey-map-head { padding: 30px 32px 24px; border-bottom: 1px solid var(--line); }
     .journey-map-head span, .sample-label, .flow-label {
@@ -304,7 +304,7 @@
     .journey-phase:last-child::before { display: none; }
     .phase-marker {
       position: relative; z-index: 1; width: 42px; height: 42px; display: grid; place-items: center;
-      border: 1px solid var(--line); color: var(--mint); background: #20201b; font-size: 12px; font-weight: 800;
+      border: 1px solid var(--line); color: var(--mint); background: #fdebd7; font-size: 12px; font-weight: 800;
     }
     .journey-phase strong { display: block; font-size: 15px; }
     .journey-phase span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
@@ -313,15 +313,15 @@
     .sample-week-grid { display: grid; grid-template-columns: minmax(0,.78fr) minmax(440px,1.22fr); gap: 72px; align-items: center; }
     .sample-copy h2 { margin-top: 12px; font-size: clamp(36px,4.7vw,56px); line-height: 1.06; letter-spacing: -.045em; }
     .sample-copy > p { margin-top: 20px; color: var(--muted); font-size: 16px; line-height: 1.7; }
-    .sample-week-card { border: 1px solid #4b4b42; background: var(--panel); }
+    .sample-week-card { border: 1px solid #d8c3a5; background: var(--panel); }
     .sample-week-head { padding: 27px 30px 24px; border-bottom: 1px solid var(--line); }
     .sample-week-head h3 { margin-top: 7px; font-size: 24px; }
     .sample-outcome { margin-top: 8px; color: var(--muted); font-size: 14px; }
     .sample-actions { padding: 8px 30px; }
     .sample-action { min-height: 62px; display: grid; grid-template-columns: 25px 1fr; gap: 14px; align-items: center; border-bottom: 1px solid var(--line); }
-    .sample-check { width: 21px; height: 21px; border: 1px solid #626258; background: #20201b; }
-    .sample-action span { color: #deddd3; font-size: 14px; }
-    .sample-mindset { margin: 0 30px 28px; padding: 18px; border-left: 3px solid var(--mint); background: #20201b; }
+    .sample-check { width: 21px; height: 21px; border: 1px solid #626258; background: #fdebd7; }
+    .sample-action span { color: #44423f; font-size: 14px; }
+    .sample-mindset { margin: 0 30px 28px; padding: 18px; border-left: 3px solid var(--mint); background: #fdebd7; }
     .sample-mindset strong { display: block; margin-top: 5px; font-size: 15px; }
     .sample-mindset p { margin-top: 4px; color: var(--muted); font-size: 12px; }
 
@@ -346,7 +346,7 @@
     .method-details[open] summary::after { content: "−"; }
     .method-details .steps { margin-bottom: 34px; }
 
-    .footer { width: min(var(--max), calc(100% - 40px)); min-height: 90px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); color: #747d98; font-size: 11px; }
+    .footer { width: min(var(--max), calc(100% - 40px)); min-height: 90px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); color: #9a8a7a; font-size: 11px; }
     .footer-links { display: flex; gap: 22px; }
 
     @media (max-width: 900px) {
@@ -394,7 +394,7 @@
   </style>
   <link rel="stylesheet" href="/lucky-product.css">
   <link rel="manifest" href="/manifest.webmanifest">
-  <meta name="theme-color" content="#11110f">
+  <meta name="theme-color" content="#fff7e7">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
